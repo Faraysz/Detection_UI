@@ -1,0 +1,6 @@
+{
+  "name": "AcademicVerify",
+  "description": "A comprehensive AI essay detector and academic integrity portal for lecturers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
